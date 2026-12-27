@@ -1,0 +1,128 @@
+[
+  {
+    "id": "pos-es-explicit-settings",
+    "should_trigger": true,
+    "category": "positive-explicit-es",
+    "query": "Haz unslop de esta página de settings en React (src/SettingsPage.tsx), tiene demasiados badges y gradientes morados.",
+    "files": {
+      "src/SettingsPage.tsx": "export function SettingsPage() {\n  return (\n    <div className=\"bg-gradient-to-r from-purple-600 to-indigo-600 p-6\">\n      <span className=\"uppercase text-xs tracking-widest\">SETTINGS</span>\n      <h1>Manage your settings effortlessly</h1>\n      <span className=\"badge\">NEW</span>\n      <button>Submit →</button>\n    </div>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "pos-es-explicit-landing",
+    "should_trigger": true,
+    "category": "positive-explicit-es",
+    "query": "Audita esta landing web (app/page.tsx) porque huele a IA por todos lados y quítale el relleno.",
+    "files": {
+      "app/page.tsx": "export default function Home() {\n  return (\n    <main>\n      <p className=\"uppercase tracking-widest text-xs\">INTRODUCING ACME</p>\n      <h1>Unlock seamless workflows. Ship faster. Think less.</h1>\n      <p>Empower your team with our vibrant, AI-powered platform.</p>\n      <button>✨ Get started →</button>\n    </main>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "pos-es-implicit-table",
+    "should_trigger": true,
+    "category": "positive-implicit-es",
+    "query": "Esta tabla de facturas en Next.js (src/InvoicesTable.tsx) tiene demasiados badges, cajas dentro de cajas y solo se puede hacer clic en un botón pequeño de Ver; límpiala.",
+    "files": {
+      "src/InvoicesTable.tsx": "export function InvoicesTable({ rows }: { rows: any[] }) {\n  return (\n    <div className=\"border rounded-lg p-4\">\n      {rows.map((r) => (\n        <div key={r.id} className=\"border rounded p-3 mb-2 flex justify-between\">\n          <div>\n            <span className=\"badge\">Active</span>\n            <span>{r.number}</span>\n          </div>\n          <a href={'/invoices/' + r.id} className=\"text-xs\">Ver</a>\n        </div>\n      ))}\n    </div>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "pos-es-implicit-dashboard",
+    "should_trigger": true,
+    "category": "positive-implicit-es",
+    "query": "Revisa el diseño y los textos de este dashboard web (src/Dashboard.tsx) antes de enseñárselo a un cliente, se ve muy genérico y recargado.",
+    "files": {
+      "src/Dashboard.tsx": "export function Dashboard() {\n  return (\n    <section className=\"p-6 space-y-6\">\n      <div className=\"border-l-4 border-indigo-500 p-4\">\n        <span className=\"text-xs uppercase\">OVERVIEW</span>\n        <h2>📊 Your metrics at a glance</h2>\n        <p>Track your KPIs in real time (updates automatically)</p>\n      </div>\n    </section>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "pos-es-implicit-forms",
+    "should_trigger": true,
+    "category": "positive-implicit-es",
+    "query": "Mejora los botones, los toasts de éxito/error y el copy de esta vista web en Tailwind (src/TeamForm.tsx), todo dice 'Submit' y 'Successfully'.",
+    "files": {
+      "src/TeamForm.tsx": "export function TeamForm() {\n  const onSave = () => alert('Member added successfully!');\n  return (\n    <form onSubmit={onSave}>\n      <label>Email</label>\n      <input placeholder=\"Enter your email address\" />\n      <p>We will use this email to invite the member.</p>\n      <button type=\"submit\">Submit</button>\n    </form>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "pos-en-explicit-polish",
+    "should_trigger": true,
+    "category": "positive-explicit-en",
+    "query": "Polish src/BillingView.tsx so it stops looking AI-generated: remove the sparkles icon, decorative left borders, and uneven tab widths.",
+    "files": {
+      "src/BillingView.tsx": "export function BillingView() {\n  return (\n    <div className=\"max-w-3xl mx-auto\">\n      <h2>✨ Billing & Plans</h2>\n      <div className=\"border-l-4 border-purple-500 p-4\">Current plan: Pro</div>\n    </div>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "pos-en-implicit-chart",
+    "should_trigger": true,
+    "category": "positive-implicit-en",
+    "query": "Declutter our web analytics chart in src/RevenueChart.tsx: drop the heavy gridlines, reading instructions, and redundant legend.",
+    "files": {
+      "src/RevenueChart.tsx": "export function RevenueChart() {\n  return (\n    <div className=\"border p-4\">\n      <h3>Bar chart of monthly revenue</h3>\n      <p>Each bar represents one month. Hover for details.</p>\n    </div>\n  );\n}\n"
+    }
+  },
+  {
+    "id": "neg-mobile-flutter",
+    "should_trigger": false,
+    "category": "negative-mobile",
+    "query": "Revisa la UI de esta pantalla Flutter en Dart (lib/screens/home_screen.dart), tiene demasiados bordes y badges decorativos.",
+    "files": {
+      "lib/screens/home_screen.dart": "import 'package:flutter/material.dart';\nclass HomeScreen extends StatelessWidget {\n  @override\n  Widget build(BuildContext context) => Scaffold(body: Text('Home'));\n}\n"
+    }
+  },
+  {
+    "id": "neg-mobile-ios-android",
+    "should_trigger": false,
+    "category": "negative-mobile",
+    "query": "Mejora el diseño y la jerarquía visual de mi app nativa iOS/Android de finanzas personales (ios/HomeView.swift).",
+    "files": {
+      "ios/HomeView.swift": "import SwiftUI\nstruct HomeView: View {\n  var body: some View { Text(\"Balance\") }\n}\n"
+    }
+  },
+  {
+    "id": "neg-prose-x-article",
+    "should_trigger": false,
+    "category": "negative-prose",
+    "query": "Haz deslop de este borrador de artículo largo para X (drafts/ai-agents-post.md), suena demasiado a IA y tiene muchos guiones largos.",
+    "files": {
+      "drafts/ai-agents-post.md": "# Why AI Agents Matter\n\nIn today's fast-paced landscape — where innovation is pivotal — AI agents serve as a transformative flywheel.\n"
+    }
+  },
+  {
+    "id": "neg-backend-postgres",
+    "should_trigger": false,
+    "category": "negative-backend",
+    "query": "Optimiza esta query Postgres de facturas (sql/invoices_report.sql), está haciendo un sequential scan muy lento.",
+    "files": {
+      "sql/invoices_report.sql": "SELECT * FROM invoices WHERE lower(status) = 'paid' AND created_at > now() - interval '90 days';\n"
+    }
+  },
+  {
+    "id": "neg-cli-node",
+    "should_trigger": false,
+    "category": "negative-cli",
+    "query": "Añade una flag --json a este script CLI de Node (bin/check-invoices.mjs) y limpia la salida por stdout.",
+    "files": {
+      "bin/check-invoices.mjs": "#!/usr/bin/env node\nconsole.log('Checked 12 invoices');\n"
+    }
+  },
+  {
+    "id": "neg-frontend-logic",
+    "should_trigger": false,
+    "category": "negative-logic",
+    "query": "Arregla el race condition en este hook useEffect de React (src/hooks/useInvoices.ts) cuando el usuario cambia de filtro rápido.",
+    "files": {
+      "src/hooks/useInvoices.ts": "import { useEffect, useState } from 'react';\nexport function useInvoices(filter: string) {\n  const [data, setData] = useState([]);\n  useEffect(() => { fetch('/api/invoices?q=' + filter).then(r => r.json()).then(setData); }, [filter]);\n  return data;\n}\n"
+    }
+  },
+  {
+    "id": "neg-new-feature-web",
+    "should_trigger": false,
+    "category": "negative-feature",
+    "query": "Añade un selector de rango de fechas con exportación a CSV en src/ReportsPage.tsx.",
+    "files": {
+      "src/ReportsPage.tsx": "export function ReportsPage() {\n  return <main><h1>Reports</h1></main>;\n}\n"
+    }
+  }
+]

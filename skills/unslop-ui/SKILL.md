@@ -1,6 +1,6 @@
 ---
 name: unslop-ui
-description: "Strip the AI look from web pages, apps, dashboards and charts: filler UI copy, decoration (eyebrows, 01/02/03 numbering, badges, dots, arrows, edge stripes), visual noise (gradients, borders, spacing, motion, edge alignment), chart clutter, and layout and behavior habits (half-clickable rows, chained skeletons, nested modals). Use when asked to clean up, tighten, polish, declutter, simplify, unslop or humanize a screen or its copy, when it looks AI-made, generic or busy, or as a final pass once you finish building or restyling a screen. Not for the build itself: redesigns into a different layout, new features, chart-type or data changes, logic refactors, isolated CSS bugs, or non-UI prose (docs, emails, blog posts)."
+description: "Strip the AI look from web apps, dashboards, forms, landings and charts: filler copy, generic buttons/toasts/errors, decoration (eyebrows, badges, dots, arrows, edge stripes, sparkles), visual noise (gradients, fake illustrations, raw colors, borders, alignment, scrollbars), chart clutter, and web UX (half-clickable rows, row hover, uneven tab widths, nested modals). Use to clean up, review, audit, polish, declutter, unslop or humanize web UI or UI copy. Not for mobile/Flutter/iOS/Android, backend/SQL, CLI/scripts, new features, logic refactors, or non-UI prose (docs, emails, blog posts, X articles)."
 license: MIT
 metadata:
   version: "2.0.0"
@@ -15,12 +15,12 @@ File links are relative to this file, or to its URL. If you cannot edit files, r
 ## Steps
 
 1. **Find the target.** A link to this skill with no other words is the whole request: apply everything, and don't ask what to clean. Work on what the user named, else the UI files changed in this conversation, else every screen in the project, the main ones first. Ask only if there is no interface to work on. If the user limits the job ("only the copy", "don't touch behavior"), apply only the matching sections.
-2. **Look around it.** Open a sibling screen and the shared components, and fix with the container, tokens and components they use. If `.unslop-ui/taste.md` exists, read [references/taste.md](references/taste.md) and apply the owner's file first.
+2. **Look around it.** Open a sibling screen and shared components; project design systems, tokens and `.unslop-ui/taste.md` ([references/taste.md](references/taste.md)) take precedence. Also apply web rules U38–U42 in [references/web-extended.md](references/web-extended.md).
 3. **List the hits.** Go one file and one section of rules at a time. Tag each with its id (`U4`, `unslop 13`, `T1` from the taste file, or `length`).
 4. **Give a verdict.** **Heavy:** tells in most sections, or one repeated across the screen. **Light:** a few tells, fix only those. **None:** nothing to edit, even if there are tasks. Say so and edit nothing.
 5. **If the user wants to see the plan first**, edit nothing. Show the verdict, one line per change (`file:line  U1  delete "INTRODUCING LEDGER"`), rewrites as old → new, what you would keep and the tasks. Ask whether to apply it.
 6. **Edit,** following the rules and the guardrails.
-7. **Review** your diff with the checklist, fix what fails, and **report**.
+7. **Second pass, review and report.** Critique the edited screen fresh, cut anything else unneeded to act, grep tests for changed UI strings, run the checklist, and **report**.
 
 ## Cut first, write little
 

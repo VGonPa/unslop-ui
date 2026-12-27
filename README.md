@@ -50,6 +50,7 @@ There is nothing to install or run.
 | U22 | Generic link and button names | "Click here", "Learn more", "Submit" |
 | U26 | Jargon and internal names | `PENDING_REVIEW`, "No entities returned by OrdersService" |
 | U27 | Repeated and low-value data | The plan name in the header and again in the card, "24 projects in total" |
+| U42 | Mixed date and number formats | Multiple date or number formats on one screen; use one format via shared helpers |
 | U9 | Badges without state | `NEW`, `AI`, `Beta` added for flavor |
 | U10 | Status dots | `animate-pulse` dot next to static data |
 | U11 | Decorative emojis and icons | `🚀 Get started`, an icon in a tinted square beside every item |
@@ -77,6 +78,9 @@ There is nothing to install or run.
 | U25 | Labels, icons, counts or toolbar items on different lines | The line most items already sit on, set in the container's padding |
 | U28 | Nested borders, a border around every group | One border level, space or a hairline inside |
 | U29 | Color, monospace or all caps without meaning | Neutral tokens, the body font, sentence case |
+| U38 | Fake gradient illustrations or drawn "photos" | Real product screenshot/photo, or delete |
+| U39 | Raw hex/rgb colors when theme tokens exist | Semantic tokens, one meaning per category color, ink text on tinted fills |
+| U40 | Clunky default web scrollbars that shift layout | Thin/overlay scrollbars and `scrollbar-gutter: stable` |
 | U30 | Smoothed lines, rounded bars, isolated points that vanish | Straight segments, square marks, a marker on isolated points |
 
 **Layout and behavior**
@@ -90,6 +94,7 @@ There is nothing to install or run.
 | U35 | Rows only partly clickable, long lists in full | The full row, with a cue before hover. About 10 items, then "Show more" |
 | U36 | Nested modals, tabs and filters lost on refresh | A step in the same dialog, view state in the URL |
 | U37 | One-off components, brand names without a logo | The project's component, the logo from its icon set |
+| U41 | Different content widths across sibling tabs or pages | Shared container width across sibling views |
 
 If the fixes add up to a new structure, it draws about three options first and waits for you to choose.
 
