@@ -15,7 +15,7 @@ File links are relative to this file, or to its URL. If you cannot edit files, r
 ## Steps
 
 1. **Find the target.** A link to this skill with no other words is the whole request: apply everything, and don't ask what to clean. Work on what the user named, else the UI files changed in this conversation, else every screen in the project, the main ones first. Ask only if there is no interface to work on. If the user limits the job ("only the copy", "don't touch behavior"), apply only the matching sections.
-2. **Look around it.** Open a sibling screen and shared components; project design systems, tokens and `.unslop-ui/taste.md` ([references/taste.md](references/taste.md)) take precedence. Also apply web rules U38–U42 in [references/web-extended.md](references/web-extended.md).
+2. **Look around it.** Open a sibling screen and shared components; project design systems, tokens and `.unslop-ui/taste.md` ([references/taste.md](references/taste.md)) take precedence. Also apply web rules U38–U44 in [references/web-extended.md](references/web-extended.md).
 3. **List the hits.** Go one file and one section of rules at a time. Tag each with its id (`U4`, `unslop 13`, `T1` from the taste file, or `length`).
 4. **Give a verdict.** **Heavy:** tells in most sections, or one repeated across the screen. **Light:** a few tells, fix only those. **None:** nothing to edit, even if there are tasks. Say so and edit nothing.
 5. **If the user wants to see the plan first**, edit nothing. Show the verdict, one line per change (`file:line  U1  delete "INTRODUCING LEDGER"`), rewrites as old → new, what you would keep and the tasks. Ask whether to apply it.

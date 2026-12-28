@@ -81,6 +81,8 @@ There is nothing to install or run.
 | U38 | Fake gradient illustrations or drawn "photos" | Real product screenshot/photo, or delete |
 | U39 | Raw hex/rgb colors when theme tokens exist | Semantic tokens, one meaning per category color, ink text on tinted fills |
 | U40 | Clunky default web scrollbars that shift layout | Thin/overlay scrollbars and `scrollbar-gutter: stable` |
+| U43 | Rounded element inside a rounded container with uneven corner gaps | `outerRadius = innerRadius + padding`, keeping radii set by the design system |
+| U44 | Multi-line heading with a single orphan word on the last line | `text-wrap: balance` on the heading |
 | U30 | Smoothed lines, rounded bars, isolated points that vanish | Straight segments, square marks, a marker on isolated points |
 
 **Layout and behavior**

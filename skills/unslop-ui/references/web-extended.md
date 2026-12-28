@@ -2,13 +2,15 @@
 
 Project-agnostic rules for web apps, dashboards, forms and landings that extend `SKILL.md`. Project design systems, theme tokens and `.unslop-ui/taste.md` always take precedence.
 
-## Additional rules (U38–U42)
+## Additional rules (U38–U44)
 
 - **U38. Fake illustrations and drawn photos.** Gradient artwork, generic SVG blob scenes or CSS-drawn "photos" standing in for real imagery. **Fix:** replace with a real product screenshot or real photo from the project, or delete the decorative visual. Never fabricate fake artwork; if no real asset exists, make it a task.
 - **U39. Raw colors instead of tokens.** Hardcoded hex/rgb values in markup (`bg-[#...]`, `style="color:#..."`) when the project defines semantic theme tokens, or pale tinted fills used as text/icon color with weak contrast. **Fix:** use the project's semantic tokens, keep one meaning per category color across the app, and put foreground/ink text on tinted fills rather than white on pastel.
 - **U40. Clunky web scrollbars.** Thick default scrollbars inside scrollable web panels or sidebars that shift page width when appearing. **Fix:** use thin, unobtrusive or overlay scrollbars and `scrollbar-gutter: stable` where layout shifts occur.
 - **U41. Inconsistent width across tabs and pages.** Sibling pages or tabs in the same web section that use different content container widths, causing horizontal jumps when switching views. **Fix:** share the same container width across sibling pages and tabs.
 - **U42. Mixed date and number formats.** Multiple date or number formats on the same view ("2026-12-27", "Dec 27", "27/12/26", or inconsistent decimal/currency formatting). **Fix:** use one consistent date and number format per view via the project's shared formatting helpers rather than hand-rolled formats.
+- **U43. Concentric corners.** A rounded element inside a rounded container with uniform padding whose corners are not concentric, so the gap between the two curves looks uneven. **Fix:** set `outerRadius = innerRadius + padding` so the gap stays even around the corner. **Keep:** radii fixed by the project design system or theme.
+- **U44. Unbalanced headlines.** A multi-line heading that leaves a single orphan word on its last line. **Fix:** apply `text-wrap: balance` to the heading, and optionally `text-wrap: pretty` on short paragraphs where it helps.
 
 ## Web & copy refinements to U1–U37
 
@@ -19,8 +21,10 @@ Apply these alongside the base rules in `SKILL.md`:
   - Success toasts: 2–3 words naming object and outcome, no "successfully", no "!" ("API key copied", "Campaign archived").
   - Error messages: state what failed and the next step the code actually supports. Never show bare "An error occurred" / "Something went wrong", and never leak raw `error.message` to users (log it in code instead).
   - Destructive confirmations: name the item and the actual consequence performed by the code; do not invent consequences.
+  - Patient form errors: show a validation error when the field loses focus (`onBlur`) or on submit, never while the person is still typing it for the first time, and clear the error as soon as the value becomes valid again. Do not change server-side validation logic.
 - **Real plurals (U26):** Replace hand-made plurals ("message(s)", "copy(ies)") with real singular/plural forms.
 - **Interactive web rows (U35):** Give clickable web list and table rows a subtle hover highlight in addition to stretching the row link and keeping the trailing chevron visible before hover.
+- **Tabular figures (U29):** Apply `tabular-nums` (`font-variant-numeric: tabular-nums`) to numeric table columns, KPIs and counters that change or line up vertically, so digits keep the same width.
 - **Hero KPIs over charts (U23):** Keep hero KPIs compact and clear of the chart plot; move them above the plot rather than obscuring data.
 - **Typographic symbols in UI copy (unslop 13):** Avoid curly/smart quotes, pilcrows (`¶`), section signs (`§`), em dashes and decorative ellipses (`…`) in UI copy (a lone "—" for an empty value or genuine text truncation is fine).
 - **Close-out checks:**
