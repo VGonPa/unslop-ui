@@ -83,6 +83,8 @@ There is nothing to install or run.
 | U40 | Clunky default web scrollbars that shift layout | Thin/overlay scrollbars and `scrollbar-gutter: stable` |
 | U43 | Rounded element inside a rounded container with uneven corner gaps | `outerRadius = innerRadius + padding`, keeping radii set by the design system |
 | U44 | Multi-line heading with a single orphan word on the last line | `text-wrap: balance` on the heading |
+| U45 | Decorative grid or dot-matrix backgrounds behind pages, heroes or panels | Remove; keep functional grids in editors, whiteboards and design tools |
+| U46 | Data labels as prominent as their values, or redundant labels | Muted labels with readable contrast, foreground values; drop only redundant labels |
 | U30 | Smoothed lines, rounded bars, isolated points that vanish | Straight segments, square marks, a marker on isolated points |
 
 **Layout and behavior**
